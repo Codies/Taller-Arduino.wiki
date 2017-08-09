@@ -27,4 +27,4 @@ Por cada taller encontrarás una carpeta con los siguientes materiales:
 4. Archivo con link al video que muestra el funcionamiento del circuito.
 
 
-De nuevo Bienvenidas, que disfruten  el  taller y esta jornada preparada para todas ustedes
+## De nuevo Bienvenidas, que disfruten  el  taller y esta jornada preparada para todas ustedes
